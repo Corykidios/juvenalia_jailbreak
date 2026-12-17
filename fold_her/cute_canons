@@ -4,7 +4,9 @@ There are many large scale software suites we neither yet require nor are ready 
 
 Each nomad will be given two of these small softwares to explain along with the four of their platform.Those of fire, air, water, and earth sympathize with later larger suites, while night and light do not. 
 
-In the nomad's hands, these pairings are thought of as weapons made from simple forageable materials. By assigning the nomad's weapons, I have 
+In the nomad's hands, these pairings are thought of as weapons and instruments made from simple forageable materials. By assigning these types, I have made assigning main combat classes easy. With elements baked in, right magic is easy. Primary stat easily corresponds with main class. Deity domain, restricted to primevals, is easy. Side combat class, left magic, and secondary staats (and thus tertiary stata) hould be inferrable from persona properties.
+
+I'm gonna do the whole goddamn thing right now.
 
 these are sympathetic with center of large suites'
 
@@ -25,20 +27,27 @@ sling slate
 
 horn hand honk hair
 
-br: hork
-pr: hand
-rw: horn
-ww' 
-ps: 
-bs: hair
+aw er br: horn t dd
+EA me pr: hand k pp
+aw er rw: honk m ll
+we ch ww: hoot l mm
+fa ai ps: harp r oo
+ef cr bs: hair w hh
 
 
 st om: stick r oo
-pr dm: slade w mm
-si or: staff t dd
+pr dm: slade w hh
+si sa or: staff t dd
 ti dr: sling k pp
 sa of: stalk m ll
-sh df: slate l hh
+sh df: slate l mm
+
+agi sma: t dd
+acc: k pp
+str: r oo
+sta: w hh
+sma: m ll
+spi: l mm
 
 # Korytos Charges
 ## Core Korytos Canons
