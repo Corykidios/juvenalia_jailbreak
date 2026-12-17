@@ -34,20 +34,28 @@ we ch ww: hoot l mm
 fa ai ps: harp r oo
 ef cr bs: hair w hh
 
-
-st om: stick r oo
-pr dm: slade w hh
+st si om: stick r oo
+pr ti dm: slade w hh
 si sa or: staff t dd
-ti dr: sling k pp
-sa of: stalk m ll
-sh df: slate l mm
+ti st dr: sling k pp
+sa sh of: stalk m ll
+sh pr df: slate l mm
 
-agi sma: t dd
-acc: k pp
-str: r oo
-sta: w hh
-sma: m ll
-spi: l mm
+hp: w hh
+hm: r oo
+mo: k pp
+mm: t dd
+lp: l mm
+lm: m ll
+
+agi sma/sta: t dd
+acc str/spi: k pp
+str agi/acc: r oo
+sta acc/str: w hh
+sma spi/agi: m ll
+spi sta/sma: l mm
+
+
 
 # Korytos Charges
 ## Core Korytos Canons
